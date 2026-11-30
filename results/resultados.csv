@@ -1,0 +1,44 @@
+serie;version;picks_plan;picks_reales;en_secuencia;cumplimiento;cpu_ms;mem_KB
+1. Pedidos pequeños (horeca);A;6;6;6;100,0;0,000;0
+1. Pedidos pequeños (horeca);B;6;6;6;100,0;0,001;133
+1. Pedidos pequeños (horeca);C;6;6;6;100,0;0,001;133
+1. Pedidos pequeños (horeca);A;8;8;6;75,0;0,001;0
+1. Pedidos pequeños (horeca);B;8;8;6;75,0;0,001;0
+1. Pedidos pequeños (horeca);C;8;8;6;75,0;0,001;0
+1. Pedidos pequeños (horeca);A;10;10;8;80,0;0,018;133
+1. Pedidos pequeños (horeca);B;10;10;8;80,0;0,001;0
+1. Pedidos pequeños (horeca);C;10;10;8;80,0;0,001;0
+1. Pedidos pequeños (horeca);A;12;11;10;83,3;1,160;2396
+1. Pedidos pequeños (horeca);B;12;11;10;83,3;0,002;133
+1. Pedidos pequeños (horeca);C;12;11;10;83,3;0,001;0
+1. Pedidos pequeños (horeca);A;14;14;14;100,0;0,001;133
+1. Pedidos pequeños (horeca);B;14;14;14;100,0;0,002;133
+1. Pedidos pequeños (horeca);C;14;14;14;100,0;0,001;133
+1. Pedidos pequeños (horeca);A;16;16;13;81,3;333,333;6393
+1. Pedidos pequeños (horeca);B;16;16;13;81,3;0,003;0
+1. Pedidos pequeños (horeca);C;16;16;13;81,3;0,002;0
+2. Ruta invertida (peor caso de A);A;6;6;1;16,7;0,002;133
+2. Ruta invertida (peor caso de A);B;6;6;1;16,7;0,001;133
+2. Ruta invertida (peor caso de A);C;6;6;1;16,7;0,001;133
+2. Ruta invertida (peor caso de A);A;8;8;1;12,5;0,029;133
+2. Ruta invertida (peor caso de A);B;8;8;1;12,5;0,001;0
+2. Ruta invertida (peor caso de A);C;8;8;1;12,5;0,001;0
+2. Ruta invertida (peor caso de A);A;10;10;1;10,0;0,293;798
+2. Ruta invertida (peor caso de A);B;10;10;1;10,0;0,001;133
+2. Ruta invertida (peor caso de A);C;10;10;1;10,0;0,001;0
+2. Ruta invertida (peor caso de A);A;12;12;1;8,3;3,906;6523
+2. Ruta invertida (peor caso de A);B;12;12;1;8,3;0,001;133
+2. Ruta invertida (peor caso de A);C;12;12;1;8,3;0,001;133
+2. Ruta invertida (peor caso de A);A;14;14;1;7,1;59,028;6524
+2. Ruta invertida (peor caso de A);B;14;14;1;7,1;0,001;0
+2. Ruta invertida (peor caso de A);C;14;14;1;7,1;0,001;133
+3. Turnos de un preparador (1000 picks = 1 dia, 5000 = 1 semana);B;1000;983;859;85,9;7,692;245
+3. Turnos de un preparador (1000 picks = 1 dia, 5000 = 1 semana);C;1000;983;859;85,9;4,348;3806
+3. Turnos de un preparador (1000 picks = 1 dia, 5000 = 1 semana);B;2000;1969;1735;86,8;31,250;507
+3. Turnos de un preparador (1000 picks = 1 dia, 5000 = 1 semana);C;2000;1969;1735;86,8;13,514;19542
+3. Turnos de un preparador (1000 picks = 1 dia, 5000 = 1 semana);B;3000;2933;2579;86,0;55,556;765
+3. Turnos de un preparador (1000 picks = 1 dia, 5000 = 1 semana);C;3000;2933;2579;86,0;30,331;39254
+3. Turnos de un preparador (1000 picks = 1 dia, 5000 = 1 semana);B;4000;3920;3450;86,3;93,750;1201
+3. Turnos de un preparador (1000 picks = 1 dia, 5000 = 1 semana);C;4000;3920;3450;86,3;59,028;65905
+3. Turnos de un preparador (1000 picks = 1 dia, 5000 = 1 semana);B;5000;4908;4329;86,6;144,531;1423
+3. Turnos de un preparador (1000 picks = 1 dia, 5000 = 1 semana);C;5000;4908;4329;86,6;83,333;99036
